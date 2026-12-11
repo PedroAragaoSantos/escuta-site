@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+</head>
+<body>
+<title>Escuta estúdio de criação</title>
+<meta name="claude:search" content="Landing page do estúdio de criação Escuta, de Sorocaba. Hero em colagem de recortes de papel com a palavra ESCUTA, seções sobre propósito, projetos (livros, textos autorais, manifestos de marca, oficinas), tabela de valores, sobre a escritora e contato. Visual de papel recortado em azul, laranja, oliva, vinho e creme.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap">
+<style>
+body{margin:0;background:#F7F4E8;color:#3C2232}
+
+/* Layout: hero em escala proporcional (1 unidade = 1px do arquivo 1440), seções com faixa vinho lateral + conteúdo */
+body{margin:0}
+:root{--cream:#F7F4E8;--cream2:#FFFDEE;--ink:#3C2232;--ink2:#2A1824;--blue:#214F85;--orange:#F26947;--orange2:#DB593F;--olive:#747735;--crimson:#BC002E;--pink:#F58E9A}
+*{box-sizing:border-box}
+.page{background:var(--cream);color:var(--ink);font-family:'Outfit',system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.page a{color:inherit}
+.page a:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.page img{max-width:none}
+
+/* ---------- HERO ---------- */
+.hero{--u:calc(100cqw / 1440);container-type:inline-size;position:relative;z-index:2;width:100%;max-width:1440px;margin:0 auto;aspect-ratio:1440 / 700}
+.eye{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.eye svg{width:100%;height:100%;display:block}
+.top{display:contents}
+.nav{position:absolute;left:48.958%;top:9.316%;display:flex;gap:calc(45*var(--u));font-size:calc(17*var(--u));font-weight:600;line-height:1}
+.nav a{text-decoration:none}
+.nav a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.tags{position:absolute;left:85.764%;top:7.714%;display:flex;gap:calc(17*var(--u));font-size:calc(15*var(--u));font-weight:600;line-height:calc(19*var(--u))}
+.tags i{display:block;flex:none;width:calc(30*var(--u));height:calc(3*var(--u));margin-top:calc(13*var(--u));background:var(--ink)}
+.tags span{display:block}
+.hl{position:absolute;left:7.639%;top:18.571%;width:calc(500*var(--u));height:calc(330*var(--u));margin:0;font-weight:800;line-height:1}
+.hl .tile,.hl .t4{position:absolute;display:block;white-space:nowrap}
+.hl .tx{position:absolute;display:block;line-height:1;white-space:nowrap}
+.hl .t1{left:calc(18.78*var(--u));top:calc(32.79*var(--u));width:calc(329.64*var(--u));height:calc(82*var(--u));background:var(--orange);transform:rotate(6.64deg)}
+.hl .t1 .tx{left:calc(26.48*var(--u));top:calc(-8.05*var(--u));font-size:calc(80*var(--u));color:var(--blue)}
+.hl .t2{left:calc(33.93*var(--u));top:calc(124.99*var(--u));width:calc(136.37*var(--u));height:calc(82*var(--u));background:var(--olive);transform:rotate(2deg)}
+.hl .t2 .tx{left:calc(14.99*var(--u));top:calc(-4.27*var(--u));font-size:calc(78*var(--u));color:var(--ink);transform:rotate(-2deg);transform-origin:0 87%}
+.hl .t3{left:calc(184.72*var(--u));top:calc(137.64*var(--u));width:calc(312.37*var(--u));height:calc(82*var(--u));background:var(--ink);transform:rotate(-1.42deg)}
+.hl .t3 .tx{left:calc(17.66*var(--u));top:calc(-7.75*var(--u));font-size:calc(78*var(--u));color:var(--cream);transform:rotate(1deg);transform-origin:0 87%}
+.hl .t4{left:calc(84*var(--u));top:calc(236.92*var(--u));font-size:calc(84*var(--u));line-height:1;color:var(--blue)}
+.lead{position:absolute;left:13.681%;top:67.23%;display:flex;flex-direction:column;align-items:flex-start;gap:calc(23.4*var(--u))}
+.lead p{margin:0;font-size:calc(20*var(--u));line-height:calc(28*var(--u));font-weight:400}
+.lead p span{display:block}
+.cta{display:flex;align-items:center;justify-content:space-between;width:calc(205*var(--u));height:calc(60*var(--u));padding:0 calc(23*var(--u)) 0 calc(28*var(--u));background:var(--blue);color:var(--cream)!important;font-size:calc(18*var(--u));font-weight:700;text-decoration:none;transition:background .2s}
+.cta svg{width:calc(24*var(--u));height:calc(24*var(--u));transition:transform .2s}
+.cta:hover{background:var(--ink)}
+.cta:hover svg{transform:translateX(5px)}
+.collage{position:absolute;left:51.389%;top:12.857%;width:47.222%;aspect-ratio:1 / 1}
+.collage img{position:absolute;display:block;transform-origin:0 0;pointer-events:none;user-select:none}
+.collage .clip{position:absolute;inset:0;clip-path:polygon(-4.535% 23.244%,43.526% -3.265%,73.858% 51.727%,25.797% 78.236%)}
+.collage > svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+/* ---------- SEÇÕES ---------- */
+.sec{position:relative;z-index:1;display:grid;grid-template-columns:clamp(64px,10.07vw,145px) minmax(0,1fr);scroll-margin-top:0}
+.band{background:var(--ink);color:var(--pink)}
+.band .lab{position:sticky;top:44px;padding:45px 0 0 clamp(14px,3.75vw,54px);font-size:14px;line-height:20px;font-weight:700;letter-spacing:.03em;text-transform:uppercase}
+.band .lab b{display:block;font-weight:700}
+.band .lab i{display:block;width:26px;height:3px;background:var(--pink);margin-top:17px}
+.main{min-width:0;padding:65px clamp(24px,5.6vw,80px) 110px clamp(24px,6.5vw,94px)}
+.h2{display:flex;align-items:center;gap:calc(.26em);margin:0;font-size:clamp(32px,3.18vw,45.76px);line-height:1.04;font-weight:800;text-wrap:balance}
+.h2 i{display:block;flex:none;width:2.155em;height:.224em;background:var(--ink);position:relative;top:.12em}
+.body{font-size:clamp(17px,1.39vw,20px);line-height:1.6;margin:0}
+.stk{display:inline-block;padding:.06em .22em .1em;font-weight:800;line-height:1.05}
+
+/* nosso pq */
+.pq{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);column-gap:clamp(32px,5.2vw,75px);align-items:start}
+.pq .lead-big{font-size:clamp(24px,2.1vw,30px);line-height:1.2;font-weight:800;margin:0 0 20px;color:var(--blue)}
+.pull{margin-top:64px;max-width:430px;padding:30px 34px 34px;background:var(--olive);color:var(--cream);font-size:clamp(26px,2.5vw,36px);line-height:1.08;font-weight:800;transform:rotate(-2.2deg)}
+
+/* projetos */
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(32px,5vw,72px);margin-top:56px;align-items:start}
+.intro .big{margin:0;font-size:clamp(26px,2.4vw,34px);line-height:1.18;font-weight:700}
+.intro .body+.body{margin-top:18px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px;margin-top:72px}
+.card{display:flex;flex-direction:column;align-items:flex-start;gap:16px;padding:34px 38px 40px;transform:rotate(var(--r,0deg));transition:transform .25s ease}
+.card:hover{transform:rotate(0deg) translateY(-5px)}
+.card .chip{font-size:12px;line-height:1;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:7px 10px 6px;border:1.5px solid currentColor}
+.card h3{margin:0;font-size:clamp(30px,2.9vw,42px);line-height:1;font-weight:800}
+.card p{margin:0;font-size:clamp(17px,1.35vw,19px);line-height:1.5}
+
+/* sobre */
+.sobre{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr);column-gap:clamp(36px,6vw,88px);align-items:start}
+.foto{position:relative;margin:6px 0 0 10px}
+.foto::before{content:"";position:absolute;inset:0;background:var(--orange);transform:rotate(-5deg)}
+.foto [data-picture-slot]{position:relative;transform:rotate(2deg)}
+.sobre .h2big{margin:0 0 32px;font-size:clamp(34px,3.9vw,56px);line-height:1.08;font-weight:800;text-wrap:balance}
+.sobre .body{max-width:60ch;font-size:clamp(17px,1.45vw,20.5px);line-height:1.62}
+.sobre .body+.body{margin-top:20px}
+.closing{margin-top:96px;display:flex;flex-wrap:wrap;gap:14px 18px;align-items:center;font-size:clamp(34px,5.9vw,86px);line-height:1;font-weight:800}
+.closing .stk{padding:.08em .2em .12em}
+
+/* valores (preços) */
+.prices{margin-top:60px;display:flex;flex-direction:column}
+.price{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) auto;column-gap:clamp(24px,4vw,56px);align-items:center;padding:30px 0;border-top:2px solid var(--ink)}
+.price:last-child{border-bottom:2px solid var(--ink)}
+.price h3{margin:0;font-size:clamp(26px,2.5vw,36px);line-height:1.05;font-weight:800}
+.price h3 small{display:block;margin-bottom:10px;font-size:12px;line-height:1;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
+.price p{margin:0;font-size:clamp(16px,1.3vw,19px);line-height:1.5}
+.price .tag{display:block;justify-self:end;min-width:clamp(190px,17vw,240px);padding:14px 22px 16px;font-weight:800;line-height:1;font-size:clamp(28px,2.7vw,38px);transform:rotate(var(--r,0deg));transition:transform .25s ease;white-space:nowrap}
+.price:hover .tag{transform:rotate(0deg) translateX(-6px)}
+.price .tag small{display:block;margin-bottom:8px;font-size:13px;font-weight:600;letter-spacing:.04em}
+.prices-note{margin:44px 0 0;display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center;justify-content:space-between}
+.prices-note p{margin:0;font-size:clamp(17px,1.4vw,20px);line-height:1.5;max-width:32em}
+.prices-note a{display:inline-block;background:var(--blue);color:var(--cream)!important;font-size:18px;font-weight:700;text-decoration:none;padding:18px 28px;transition:background .2s}
+.prices-note a:hover{background:var(--ink)}
+
+/* contato */
+.sec.dark{background:var(--ink);color:var(--cream)}
+.sec.dark .band{background:var(--ink2)}
+.contato h2{margin:0;font-size:clamp(36px,4.45vw,64px);line-height:1.08;font-weight:800;text-wrap:balance;max-width:16em}
+.mail-row{margin-top:56px;display:flex;flex-wrap:wrap;gap:22px 28px;align-items:center}
+.mail-row .ask{font-size:22px;font-weight:600;color:var(--pink)}
+.mail{display:inline-block;background:var(--orange);color:var(--ink)!important;font-size:clamp(22px,2.8vw,40px);line-height:1;font-weight:800;text-decoration:none;padding:.3em .55em .34em;transform:rotate(-1.2deg);transition:transform .2s}
+.mail:hover{transform:rotate(0deg) translateY(-3px)}
+.addr{margin-top:36px;font-size:18px;line-height:1.5}
+.addr b{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--pink);margin-bottom:4px}
+.foot{margin-top:96px;padding-top:40px;border-top:1px solid rgba(247,244,232,.22);display:flex;flex-wrap:wrap;gap:24px 32px;align-items:flex-end;justify-content:space-between;font-size:15px;letter-spacing:.04em}
+.page .logo{display:block;box-sizing:border-box;width:clamp(260px,40vw,580px);height:auto;max-width:100%;background:none;padding:0}
+
+.copy{font:inherit;font-size:16px;font-weight:600;color:var(--cream);background:transparent;border:2px solid var(--cream);padding:12px 18px;cursor:pointer;transition:background .2s,color .2s}
+.copy:hover{background:var(--cream);color:var(--ink)}
+.copy:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+
+/* ---------- MOBILE ---------- */
+@media (max-width:860px){
+  .hero{--u:calc(100cqw / 540);aspect-ratio:auto;display:flex;flex-direction:column;gap:34px;padding:22px max(16px,env(safe-area-inset-right,0px)) 40px max(16px,env(safe-area-inset-left,0px));overflow:hidden}
+  .eye{overflow:hidden}
+  .eye svg{position:absolute;left:-70%;top:40px;width:230%;height:auto}
+  .top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;position:relative}
+  .nav,.tags,.hl,.lead,.collage{position:relative;left:auto;top:auto}
+  .nav{font-size:17px;gap:22px;padding-top:2px}
+  .tags{font-size:14px;line-height:18px;gap:10px}
+  .tags i{width:22px;margin-top:12px;height:3px}
+  .hl{width:calc(500*var(--u));height:calc(330*var(--u));margin-top:6px}
+  .lead{gap:26px}
+  .lead p{font-size:18px;line-height:1.5}
+  .lead p span{display:inline}
+  .cta{width:auto;height:56px;gap:36px;padding:0 22px 0 26px;font-size:18px}
+  .cta svg{width:24px;height:24px}
+  .collage{width:min(100%,520px);margin:0 auto;overflow:hidden}
+  .sec{grid-template-columns:minmax(0,1fr)}
+  .band .lab{position:static;display:flex;align-items:center;gap:12px;padding:14px max(16px,env(safe-area-inset-left,0px))}
+  .band .lab b{display:inline}
+  .band .lab i{margin:0}
+  .main{padding:44px max(16px,env(safe-area-inset-right,0px)) 72px max(16px,env(safe-area-inset-left,0px))}
+  .pq,.intro,.sobre,.price{grid-template-columns:minmax(0,1fr)}
+  .price{row-gap:14px;padding:26px 0}
+  .price .tag{justify-self:start;min-width:0;margin-top:6px}
+  .prices{margin-top:40px}
+  .prices-note{margin-top:36px}
+  .pq .col2{margin-top:32px}
+  .pull{margin-top:44px;margin-left:6px}
+  .intro{margin-top:36px;row-gap:22px}
+  .cards{grid-template-columns:minmax(0,1fr);margin-top:48px;gap:24px}
+  .foto{max-width:320px;margin:0 0 56px 12px}
+  .closing{margin-top:64px}
+  .mail-row{margin-top:40px}
+  .foot{margin-top:64px}
+}
+@media (prefers-reduced-motion:reduce){.card,.mail,.cta,.cta svg{transition:none}}
+
+/* ---------- ANIMAÇÕES ---------- */
+html{scroll-behavior:smooth}
+@keyframes slap{from{opacity:0;scale:.55;translate:0 26px}to{opacity:1;scale:1;translate:0 0}}
+@keyframes rise{from{opacity:0;translate:0 22px}to{opacity:1;translate:0 0}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;scale:.45;translate:0 -46px}60%{opacity:1}to{opacity:1;scale:1;translate:0 0}}
+@keyframes drift{from{opacity:0;translate:0 30px}to{opacity:1;translate:0 0}}
+.eye{animation:fade 1.6s ease .1s both}
+.nav,.tags{animation:fade .8s ease .25s both}
+.hl .t1{animation:slap .75s cubic-bezier(.2,1.5,.4,1) .2s both}
+.hl .t2{animation:slap .75s cubic-bezier(.2,1.5,.4,1) .42s both}
+.hl .t3{animation:slap .75s cubic-bezier(.2,1.5,.4,1) .62s both}
+.hl .t4{animation:rise .8s cubic-bezier(.2,.8,.2,1) .9s both}
+.lead p{animation:rise .8s cubic-bezier(.2,.8,.2,1) 1.1s both}
+.cta{animation:rise .8s cubic-bezier(.2,.8,.2,1) 1.3s both}
+.collage > .clip{animation:drift 1s ease .3s both}
+.collage > img:nth-of-type(1){animation:drift 1s ease .45s both}
+.collage > img:nth-of-type(2){animation:drift 1s ease .6s both}
+.collage > img:nth-of-type(3){animation:drift 1s ease .75s both}
+.collage > img:nth-of-type(4){animation:drift 1s ease .9s both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .7s cubic-bezier(.2,1.4,.4,1) var(--d,.5s) both}
+.rv{transition:opacity .8s ease var(--rd,0s),translate .8s cubic-bezier(.2,.7,.2,1) var(--rd,0s)}
+.card.rv{transition:opacity .8s ease var(--rd,0s),translate .8s cubic-bezier(.2,.7,.2,1) var(--rd,0s),transform .25s ease}
+.rv.pre{opacity:0;translate:0 34px}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .eye,.nav,.tags,.hl .t1,.hl .t2,.hl .t3,.hl .t4,.lead p,.cta,.collage > *,.pop{animation:none!important}
+  .rv,.rv.pre{transition:none;opacity:1;translate:0 0}
+}
+
+</style>
+
+
+<div class="page">
+
+<!-- ================= HERO ================= -->
+<header class="hero">
+  <div class="eye" aria-hidden="true">
+    <svg viewBox="0 0 1440 700" preserveAspectRatio="xMinYMin slice">
+      <g opacity=".08" fill="#28477C" stroke="#28477C" stroke-width="8" stroke-miterlimit="10">
+        <path d="M331.91,265.86c-146.91-28-305.7-22.05-437.94,54.25-64.93,37.46-120.47,90.14-158.08,155.21-.92,1.6-1.64,3.2-2.17,4.78-7.07,10.04-7.86,25.69,4.71,35.23,125.06,94.88,282.97,160.8,442.36,149.39,86.01-6.15,163.05-38.31,241.33-72l125.47-53.99c26.88-11.57,62.78-21.52,80.37-46.37,13.86-3.08,25.66-17.85,16.76-34.05-62.67-114.05-190.38-169.12-312.8-192.45ZM-217.7,489.45c55.96-89.73,144.92-145.23,243.55-172.3-30.93,30.9-50.06,78.54-55.25,117.71-11.26,84.92,43.27,153.6,122.09,179.22,2.93.95,5.93,1.86,8.95,2.74-115.49-10.56-225.28-60.04-319.35-127.36ZM227.16,578.23c-67.34,14.61-168.73-5.66-201.31-73.28-21.93-45.54-2.98-143.56,49.71-167.39,5.08,1.42,10.87.96,16.86-2.36,1.86-1.04,3.76-1.96,5.66-2.82,3.43-.12,6.93-.05,10.56.42,8.61,1.11,14.8-1.99,18.55-7.06,57.94-2.27,123.86,52.74,149.62,96.53,32.4,55.08,22.11,140.39-49.66,155.96ZM549.81,486.86c-19.52,8.4-39.03,16.8-58.55,25.19-36.24,15.6-72.49,31.21-108.74,46.79-27.48,11.81-54.94,23.03-82.79,32.52,5.81-5.42,11.18-11.48,16.01-18.28,43.78-61.69,28.99-142.36-15.4-198.84-23.19-29.51-57.72-58.47-96-76.53,136.69,5.32,306.03,43.26,386.9,163.3-4.96,14.35-28.83,20.43-41.43,25.85Z"></path>
+        <path d="M779.3,372.35c-98.15-141.88-255.58-230.19-424.68-256.49C178.74,88.49-.06,133.02-152.4,222.33c-89.8,52.65-170.57,120.05-240.34,197.17-20.2,22.34,12.19,56.4,32.53,33.92C-246.64,327.89-102.3,227.08,61.83,180.97c157.37-44.21,328.5-33.15,475.08,41.63,79.76,40.69,150.22,98.75,201.33,172.62,17.05,24.64,58.32,2.07,41.07-22.87Z"></path>
+      </g>
+    </svg>
+  </div>
+
+  <div class="top">
+    <nav class="nav" aria-label="Principal">
+      <a href="#projetos">projetos</a>
+      <a href="#sobre">sobre</a>
+      <a href="#contato">contato</a>
+    </nav>
+    <div class="tags"><i></i><div><span>palavra</span><span>encontro</span><span>criação</span></div></div>
+  </div>
+
+  <h1 class="hl">
+    <span class="tile t1"><span class="tx">escutar</span></span>
+    <span class="tile t2"><span class="tx">é o</span></span>
+    <span class="tile t3"><span class="tx">começo</span></span>
+    <span class="t4">de tudo.</span>
+  </h1>
+
+  <div class="lead">
+    <p><span>Escutamos pessoas, marcas e ideias</span> <span>para dar forma ao que precisa ser dito,</span> <span>em livro, newsletter, roteiro ou manifesto.</span></p>
+    <a class="cta" href="#projetos">ver projetos
+      <svg viewBox="0 0 24 24" fill="none" stroke="#F7F4E8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"></path></svg>
+    </a>
+  </div>
+
+  <div class="collage" role="img" aria-label="Colagem com a palavra ESCUTA em letras recortadas, folhas em preto e branco, papéis de caça-palavras e uma mão segurando um teclado">
+    <div class="clip" aria-hidden="true"><img alt="" src="img/c0.webp" style="left:-17.759%;top:11.854%;width:81.097%;height:114.706%;transform:rotate(-28.88deg)"></div>
+    <img alt="" aria-hidden="true" src="img/c1.webp" style="left:55.977%;top:-8.114%;width:42.644%;height:58.308%;transform:rotate(35.4607deg) skewX(1.513deg)">
+    <img alt="" aria-hidden="true" src="img/c2.webp" style="left:18.849%;top:105.093%;width:65.118%;height:81.397%;transform:rotate(-125.13deg)">
+    <img alt="" aria-hidden="true" src="img/c3.webp" style="left:39.218%;top:42.824%;width:46.371%;height:65.588%">
+    <img alt="" aria-hidden="true" src="img/c4.webp" style="left:154.687%;top:59.397%;width:91.832%;height:114.79%;transform:rotate(138.1656deg)">
+    <svg viewBox="740 90 680 680" aria-hidden="true"><g class="pop" style="--d:1.1s"><rect fill="#BC002E" x="1045.94" y="487.1" width="155.22" height="161.75" transform="translate(59.37 -104.69) rotate(5.48)"></rect></g><g class="pop" style="--d:0.5s"><rect fill="#28477C" x="927.35" y="193.88" width="137.1" height="185.65" transform="translate(-12.26 46.64) rotate(-2.67)"></rect></g><g class="pop" style="--d:0.62s"><rect fill="#747735" x="1055.4" y="214.15" width="128.05" height="145.12"></rect></g><g class="pop" style="--d:0.74s"><polygon fill="#3D2534" points="1068.21 520.82 928.59 500.55 940.03 331.92 1085.4 346.23 1068.21 520.82"></polygon></g><g class="pop" style="--d:0.86s"><rect fill="#DB593F" x="1050.15" y="354.28" width="155.8" height="140.37"></rect></g><g class="pop" style="--d:0.62s"><path fill="#DB593F" d="M960.81,237.26c-5.37,4.69-16.72,25.41-20.34,31.73-5.64,9.86-8.45,20.19-5.69,31.49,2.89,11.87,6.21,25.32,17.3,28.72,16.03,4.92,40.37,12.3,66.6,7.86,2.63-.45,9.62-4.63,9.62-4.63l8.9-6c3.15-2.12,6.04-4.73,8.77-7.51,2.68-2.73,4.67-6.01,5.86-9.58,1.45-4.34,3.9-9.82-.56-13.39,0,0,0,0,0,0-6.9-7.15-5.07,1.32-19.98,6.95l-16.83,9.73-1.07.5c-9.45,4.41-20.23,5.06-30.15,1.84l-3.16-1.03-11.38-6.41c-11.7-8.17-7.9-21.57-7.93-23.03,0-1.61.85-4.88,2.92-4.8l10.32.39s10.98,1.48,16.73,2.67h0c13.97,3.17,28.62,1.32,41.36-5.22l5.74-2.94c6.48-3.01,9.88-6.13,10.51-11.65,1.34-7.15,1.37-6.73,1.66-11.49.02-.35,3.85-11.52-8.75-20.22l-11.12-7.79c-6.62-4.21-13.79-5.4-23.31-5.4-34.83-.61-46.02,19.19-46.02,19.19ZM981.34,262.68c1.66-4.37,4.79-7.49,9.37-10.11l4.98-2.85,6.68-4.98c1.57-.92,2.32-1.7,5.07-2.74,3.38-.88,5.6-.65,8.03,2.65,2.16,2.93.68,4.06-.91,7.66-1.66,3.76-3.87,5.75-6.51,8.43-5.04,5.1-9.88,5.94-17.54,7.41-3.11.6-4.88.69-7.27-.49-2.84-2.21-2.53-3.3-1.88-5Z"></path></g><g class="pop" style="--d:0.74s"><path fill="#214F85" d="M1120.32,334.77c-5.83,0-11.45-.76-16.84-2.3-5.4-1.53-10.36-3.72-14.88-6.56-4.52-2.84-8.46-6.31-11.81-10.39l15.31-15.31c3.64,4.23,7.84,7.4,12.58,9.52,4.74,2.12,10.09,3.17,16.08,3.17,5.39,0,9.48-.8,12.25-2.41,2.77-1.6,4.16-3.94,4.16-7s-1.31-5.69-3.94-7.43c-2.62-1.75-6.02-3.24-10.17-4.49-4.16-1.24-8.53-2.51-13.12-3.83-4.6-1.31-8.97-3.1-13.13-5.36s-7.54-5.36-10.17-9.3-3.94-9.04-3.94-15.31c0-6.71,1.56-12.47,4.7-17.28,3.13-4.81,7.58-8.53,13.35-11.16,5.76-2.62,12.65-3.94,20.67-3.94,8.46,0,15.93,1.5,22.42,4.49,6.49,2.99,11.92,7.47,16.3,13.45l-15.31,15.31c-3.06-3.79-6.56-6.64-10.5-8.53-3.94-1.89-8.46-2.84-13.56-2.84-4.82,0-8.53.73-11.16,2.19-2.62,1.46-3.94,3.57-3.94,6.34,0,2.92,1.31,5.18,3.94,6.78,2.62,1.61,6.02,2.99,10.17,4.16,4.16,1.17,8.53,2.45,13.12,3.83,4.6,1.39,8.97,3.28,13.13,5.69,4.15,2.41,7.54,5.62,10.17,9.63,2.62,4.01,3.94,9.23,3.94,15.64,0,10.21-3.57,18.3-10.72,24.28-7.15,5.98-16.85,8.97-29.1,8.97Z"></path></g><g class="pop" style="--d:0.86s"><path fill="#747735" d="M996.38,482.52l5.04-1.15c1.4-.32,2.77-.76,4.09-1.3l6.14-2.54c8.04-3.33,15.28-8.34,21.23-14.7l.69-.74c.71-.76,3.48-3.38,4.17-4.21,2.07-2.48,1.7-1.98,3.25-3.57,3.63-3.72,7.99-5.45,5.35-10.03-1.81-3.15-4.13-3.82-6.79-3.54-4.9.51-8.44,2.48-12.28,5.32-2.33,1.72-4.42,2.6-7.27,4.71l-12.96,9.62s-.06.04-.08.06c-4.86,3.56-11.68,3.09-16.39-.67-.68-.54-1.35-1.12-2.04-1.73-8.19-7.19-15.09-16.21-15.71-27.78-.59-11.07,4.24-21.68,11.28-30.26,5.42-6.6,14.15-8.35,21.73-9.38,8.52-1.16,10.42,6.45,19.78,4.38,3.33-.74,5.98-3.39,7.33-6.6,0,0,2.85-4.98,2.86-6.83,0-1.42-2.15-5.2-2.15-5.2-1.63-3.95-4.36-5.79-8.34-5.94-9.72-.36-19.05,1.27-28.61,2.51-7.42.97-13.57,3.4-19.57,7.76l-10.93,7.94-4.93,5.44c-19.69,21.72-18.94,56.59,2.83,76.22,5.46,4.93,6.91,8.75,12.31,10.6,0,0,10.24,3.65,19.97,1.62Z"></path></g><g class="pop" style="--d:0.98s"><path fill="#3D2534" d="M1123.37,478.53c-8.92,0-16.85-1.97-23.79-5.92-6.94-3.95-12.35-9.39-16.22-16.33-3.88-6.94-5.81-14.94-5.81-24.01v-61.16h24.12v60.06c0,5.12.84,9.47,2.52,13.04,1.68,3.59,4.17,6.33,7.45,8.22,3.29,1.91,7.2,2.85,11.73,2.85,7.02,0,12.39-2.08,16.11-6.25,3.73-4.17,5.59-10.12,5.59-17.87v-60.06h24.12v61.16c0,9.21-1.94,17.29-5.81,24.22-3.88,6.95-9.25,12.36-16.12,16.23-6.87,3.87-14.83,5.81-23.89,5.81Z"></path></g><g class="pop" style="--d:1.22s"><path fill="#FFFDEE" d="M1125.63,626.55c-9.29-1.08-17.41-4.42-24.36-10-6.95-5.59-12.14-12.68-15.56-21.26-3.42-8.58-4.54-17.87-3.38-27.88,1.18-10.15,4.42-19,9.72-26.57,5.3-7.56,11.98-13.3,20.04-17.22,8.06-3.91,16.73-5.33,26.02-4.25,7.86.91,14.63,3.41,20.32,7.47,5.68,4.07,9.97,9.24,12.86,15.51,2.89,6.28,3.9,13.13,3.04,20.56l-3.44,29.58c-.87,7.43-3.39,13.87-7.57,19.32-4.19,5.45-9.55,9.5-16.08,12.14-6.54,2.64-13.74,3.5-21.6,2.59ZM1132.08,604.71c8.72,1.01,16.1-1.09,22.14-6.33,6.04-5.24,9.59-12.43,10.66-21.57.71-6.14.13-11.71-1.75-16.72-1.88-5-4.85-9.07-8.89-12.22-4.05-3.15-9.01-5.07-14.87-5.75-5.72-.67-10.91.07-15.57,2.21-4.67,2.14-8.53,5.41-11.58,9.84-3.05,4.43-4.93,9.71-5.65,15.85-.72,6.15-.1,11.72,1.85,16.73,1.95,5.01,4.95,9.09,9.01,12.24,4.05,3.15,8.93,5.06,14.65,5.72ZM1157.39,628.08l3.22-27.65,6.99-24.61-1.18-25.34,2.94-25.29,23.58,2.74-11.98,102.88-23.58-2.74Z"></path></g><g class="pop" style="--d:0.98s"><rect fill="#FFFCEC" x="937.42" y="492.25" width="141.51" height="168.21" transform="translate(-57.33 114.5) rotate(-6.32)"></rect></g><g class="pop" style="--d:1.1s"><path fill="#28477C" d="M952.5,550.17l18.38-2.04c9.52-.03.02,24.65,4.73,46.1,6.55,29.8,18.36,45.03,45.92,50.59,4.82.97,12.52.11,16.91-2.1,7.51-3.79,10.19-7.82,13.41-14.91.87-1.91,1.43-3.97,1.58-6.06l1.63-25.53c.13-1.75-.76-2.93-1.63-3.44-1.6-.93-3.29-.49-4.19-.18-6.24,2.18-6.24,10.82-7.4,17.21,0,0-.6,11.05-2.55,14.03-3.63,5.56-13.33,4.6-18.19,3.43-10.99-2.64-16.46-12.69-21.05-23.68h0c-6.08-11.56-8.69-24.66-7.53-37.67.04-.4.07-.8.1-1.18v-.15c.62-8.65,5.69-18.69,14.19-20.42l32.69-3.55c4.23-.54,6.94-.84,11.99-1.4l3.83-.42c2.19-.77,1.48-7.54.25-14.64-1.28-6.38-9.81-4.26-14.72-3.26l-18.2,1.84c-.6.12-1.21.21-1.82.28l-18.54,1.98c5.65-15.68,2.76-7.77,6.11-17.66.41-1.21-.89-2.39-2.1-2.79l-9.95-3.29c-4.99-.21-5.55,5.55-7.63,9.78h0c-.72,1.47-5.97,16.04-8.41,16.4-10.08,1.52-19.61,2.17-29.71,3.29.42,3.65,1.19,9.31,1.21,12.07l.68,7.39Z"></path></g></svg>
+  </div>
+</header>
+
+<!-- ================= NOSSO PQ ================= -->
+<section class="sec" id="pq">
+  <div class="band"><div class="lab"><b>NOSSO</b><b>PQ</b><i></i></div></div>
+  <div class="main">
+    <div class="pq">
+      <div>
+        <h2 class="h2"><i></i><span>o que ouvimos?</span></h2>
+        <div class="pull">a fala precisa do espaço de escuta.</div>
+      </div>
+      <div class="col2">
+        <p class="lead-big">Grandes ideias não surgem do nada.</p>
+        <p class="body">Antes da primeira palavra escrita, existe a sensação. A fala precisa do espaço de escuta. As perguntas, a elaboração, o silêncio e, é claro, um bom café à mesa. É nesse tempo que a gente encontra o que precisa ser dito, mesmo sem saber a melhor forma de expressar. É aqui que a palavra imaginada ganha registro no papel – não sem antes existir presença.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= NOSSOS PROJETOS ================= -->
+<section class="sec" id="projetos">
+  <div class="band"><div class="lab"><b>NOSSOS</b><b>PROJETOS</b><i></i></div></div>
+  <div class="main">
+    <h2 class="h2"><i></i><span>o que cabe em uma palavra?</span></h2>
+    <div class="intro">
+      <p class="big">A Escuta é um estúdio de criação – e não uma agência de comunicação.</p>
+      <div>
+        <p class="body">Trabalhamos com atenção total ao cliente e número limitado de projetos por vez, cada um com acompanhamento humano do começo à conclusão – todos com a palavra no centro.</p>
+        <p class="body">Acreditamos que escutar é um ofício e que ele se aprende junto. Por isso a ESCUTA tem duas frentes: projetos, onde a gente escreve com você, e encontros, onde a gente se reúne para ler, escrever e fazer com as mãos.</p>
+      </div>
+    </div>
+    <div class="cards">
+      <article class="card" style="--r:-1.3deg;background:#214F85;color:#F7F4E8">
+        <span class="chip">projeto</span>
+        <h3>Livros</h3>
+        <p>Do primeiro capítulo à última revisão. Livros de biografias, memórias e corporativos. A gente estrutura, escreve e conduz a obra até o lançamento.</p>
+      </article>
+      <article class="card" style="--r:1deg;background:#F26947;color:#3C2232">
+        <span class="chip">projeto</span>
+        <h3>Textos autorais</h3>
+        <p>Desenhamos a linha editorial, o tom e o ritmo, escrevendo textos sob medida para projetos como newsletters, roteiros e outras demandas.</p>
+      </article>
+      <article class="card" style="--r:.8deg;background:#3C2232;color:#F7F4E8">
+        <span class="chip">projeto</span>
+        <h3>Manifestos de marca</h3>
+        <p>O manifesto é um decreto. É o texto que levanta a bandeira sobre o que a marca acredita. Curto, inteiro, assinado por quem vive a realidade do dia a dia.</p>
+      </article>
+      <article class="card" style="--r:-1deg;background:#BC002E;color:#F7F4E8">
+        <span class="chip">encontro</span>
+        <h3>Oficinas</h3>
+        <p>Encontros para ler, escrever e fazer com as mãos. A palavra divide a mesa com experiências para criar junto, da pintura até outras alquimias na cozinha.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= NOSSOS VALORES (PREÇOS) ================= -->
+<section class="sec" id="valores">
+  <div class="band"><div class="lab"><b>NOSSOS</b><b>VALORES</b><i></i></div></div>
+  <div class="main">
+    <h2 class="h2"><i></i><span>quanto custa uma palavra?</span></h2>
+    <div class="prices">
+      <div class="price">
+        <h3><small>projeto</small>Livros</h3>
+        <p>Estrutura, escrita e revisão da obra até o lançamento. Prazo médio de 6 a 12 meses.</p>
+        <span class="tag" style="--r:-2deg;background:#214F85;color:#F7F4E8"><small>a partir de</small>R$ 18.000</span>
+      </div>
+      <div class="price">
+        <h3><small>projeto</small>Textos autorais</h3>
+        <p>Linha editorial, tom e ritmo para newsletters e roteiros. Pacote mensal com 4 entregas.</p>
+        <span class="tag" style="--r:1.5deg;background:#F26947;color:#3C2232"><small>por mês</small>R$ 2.800</span>
+      </div>
+      <div class="price">
+        <h3><small>projeto</small>Manifestos de marca</h3>
+        <p>Entrevistas, escrita e duas rodadas de ajustes. Entrega em cerca de 3 semanas.</p>
+        <span class="tag" style="--r:-1deg;background:#3C2232;color:#F7F4E8"><small>a partir de</small>R$ 6.500</span>
+      </div>
+      <div class="price">
+        <h3><small>encontro</small>Oficinas</h3>
+        <p>Encontros de 3 horas para ler, escrever e fazer com as mãos. Materiais inclusos, turmas de até 12 pessoas.</p>
+        <span class="tag" style="--r:2deg;background:#BC002E;color:#F7F4E8"><small>por pessoa</small>R$ 180</span>
+      </div>
+    </div>
+    <div class="prices-note">
+      <p>Cada projeto nasce de uma conversa. Os valores são um ponto de partida e o orçamento final sai depois que a gente escuta.</p>
+      <a href="#contato">pedir orçamento</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SOBRE ================= -->
+<section class="sec" id="sobre">
+  <div class="band"><div class="lab"><b>SOBRE</b><i></i></div></div>
+  <div class="main">
+    <div class="sobre">
+      <div class="foto">
+        <div style="width:100%;aspect-ratio:4 / 5;background:#E2DCC4;color:#3C2232;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:600">foto da Gabi</div>
+      </div>
+      <div>
+        <h2 class="h2big">Por trás da marca, <span class="stk" style="background:#214F85;color:#F7F4E8;transform:rotate(-1deg)">a escritora que escuta.</span></h2>
+        <p class="body">Meu nome é Gabrielle Albuquerque, mas prefiro que me chame de Gabi, combinado? Sou jornalista, escritora e a voz por trás da ESCUTA. Moro em Sorocaba (SP) e escrevo profissionalmente desde 2009 para pessoas, empresas e instituições de todo o Brasil.</p>
+        <p class="body">Sou formada em Comunicação Social, com pós-graduação em Escrita e Criação e em Políticas Públicas. Para além da teoria, foi a prática que trouxe os maiores aprendizados: quase duas décadas entre redações de jornalismo, assessoria de imprensa e liderança de comunicação corporativa me ensinaram que texto começa na escuta.</p>
+        <p class="body">As histórias estão prontas. Só esperam alguém com habilidade para escutá-las. Até aqui, já escrevi e participei da organização de livros como autora, co-autora, revisora, preparadora, entre outras frentes. Escutar e trazer a voz ao papel é um trabalho de autoria. Este é o meu principal ofício.</p>
+        <p class="body">Vivo de contar histórias, mas não deixo de dar voz à minha: publico textos de própria autoria na newsletter e no perfil Gabi Escreve. Agora, preparo meu livro de estreia.</p>
+      </div>
+    </div>
+    <p class="closing" style="margin-bottom:0">
+      <span class="stk" style="background:#F26947;color:#3C2232;transform:rotate(-2deg)">mais autoralidade</span>
+      <span class="stk" style="background:#3C2232;color:#F7F4E8;transform:rotate(1.2deg)">e menos autoridade</span>
+    </p>
+  </div>
+</section><section class="sec dark" id="contato">
+  <div class="band" style="background-color: #F26947"><div class="lab"><b style="color: #3c2232">CONTATO</b><i style="background-color: #3c2232"></i></div></div>
+  <div class="main contato">
+    <h2>bora marcar uma conversa com <span class="stk" style="background:#F26947;color:#3C2232;transform:rotate(-1.5deg)">escuta de verdade?</span></h2>
+    <div class="mail-row">
+      <span class="ask">Escreve pra mim:</span>
+      <a class="mail" href="mailto:contato@escutaestudio.com.br">contato@escutaestudio.com.br</a>
+      <button class="copy" type="button" id="copy">copiar e-mail</button>
+    </div>
+    <p class="addr"><b>Endereço</b>Edifício West Point. Parque Campolim. Sorocaba, SP</p>
+    <div class="foot">
+      <img class="logo" alt="ESCUTA" src="img/logo.webp">
+      <span>ESCUTA · estúdio de criação</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTATO ================= -->
+
+
+</div>
+
+
+<script>
+(function(){
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var sel=['.sec .h2','.pull','.pq .col2','.intro > *','.card','.price','.prices-note','.foto','.sobre .h2big','.sobre .body','.closing','.contato h2','.mail-row','.addr','.foot'];
+  var els=[];
+  sel.forEach(function(q){
+    document.querySelectorAll(q).forEach(function(el,i){
+      if(els.indexOf(el)>-1)return;
+      el.classList.add('rv');
+      el.style.setProperty('--rd',(Math.min(i,4)*0.09)+'s');
+      els.push(el);
+    });
+  });
+  if(!reduce&&'IntersectionObserver' in window){
+    var vh=window.innerHeight;
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.remove('pre'); io.unobserve(e.target);} });
+    },{threshold:0.12,rootMargin:'0px 0px -6% 0px'});
+    els.forEach(function(el){
+      if(el.getBoundingClientRect().top>vh*0.9){ el.classList.add('pre'); io.observe(el); }
+    });
+  }
+  var btn=document.getElementById('copy');
+  if(btn){
+    btn.addEventListener('click',function(){
+      var t='contato@escutaestudio.com.br';
+      function ok(){ btn.textContent='copiado!'; setTimeout(function(){btn.textContent='copiar e-mail';},1800); }
+      if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(t).then(ok,function(){btn.textContent=t;}); }
+      else{ btn.textContent=t; }
+    });
+  }
+})();
+</script>
+
+</body>
+</html>
